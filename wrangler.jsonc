@@ -9,6 +9,20 @@
 	"compatibility_date": "2025-09-27",
 	"observability": {
 		"enabled": true
+	},
+	"d1_databases": [
+		{
+			"binding": "feedback_db",
+			"database_name": "feedback_db",
+			"database_id": "ea929751-8f86-4580-b9da-7dd0ae585e2f",
+			"remote": true
+			
+
+		}
+	],
+
+	"ai": {
+		"binding": "AI"
 	}
 	/**
 	 * Smart Placement
